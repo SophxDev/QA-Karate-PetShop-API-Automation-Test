@@ -1,0 +1,21 @@
+{
+  "category": {
+    "id": 1,
+    "name": "dog"
+  },
+  "name": "Bob",
+  "photoUrls": [
+    "https://png.pngtree.com/png-vector/20250111/ourmid/pngtree-golden-retriever-dog-pictures-png-image_15147078.png"
+  ],
+  "tags": [
+    {
+      "id": 10,
+      "name": "cute"
+    },
+    {
+      "id": 20,
+      "name": "small"
+    }
+  ],
+  "status": "available"
+}
